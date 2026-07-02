@@ -1,0 +1,27 @@
+# credentials — never upload these
+.env
+config.env
+credentials.txt
+
+# large data files — too big for GitHub
+data/
+models/*.pkl
+tableau/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Jupyter
+.jupyter/
+
+# VS Code
+.vscode/
+
+# logs
+etl/logs/
+
+# Excel outputs (optional — keep if small)
+excel/*.png
